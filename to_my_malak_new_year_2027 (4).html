@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To My Malak — New Year 2027</title>
+
+  <!-- Custom Inline SVG Favicon: Minimalist Crescent & Star in Champagne Gold -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307050a'/%3E%3Cpath d='M38 14a18 18 0 1 0 14 29 14 14 0 1 1-14-29Z' fill='%23e6c78d'/%3E%3Cpath d='M44 16l1.5 4.5L50 22l-4.5 1.5L44 28l-1.5-4.5L38 22l4.5-1.5L44 16Z' fill='%23f7f2eb'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display, Great Vibes, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#07050a',
+            burgundy: {
+              DEFAULT: '#2b0d17',
+              deep: '#1a070e',
+              rich: '#4a1525',
+              glow: '#6e1f36'
+            },
+            champagne: {
+              DEFAULT: '#e6c78d',
+              deep: '#c9a45c',
+              soft: '#f3e1bd'
+            },
+            rose: {
+              dusty: '#d4a5a5',
+              muted: '#9e6b73'
+            },
+            ivory: '#f7f2eb'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #07050a;
+      color: #f7f2eb;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #07050a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #4a1525, #c9a45c);
+      border-radius: 9999px;
+    }
+
+    /* Ambient Background Layers */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(74, 21, 37, 0.55), transparent 65%),
+        radial-gradient(ellipse 60% 50% at 85% 40%, rgba(201, 164, 92, 0.08), transparent 60%),
+        radial-gradient(ellipse 65% 55% at 10% 75%, rgba(74, 21, 37, 0.4), transparent 65%),
+        radial-gradient(ellipse 90% 45% at 50% 105%, rgba(43, 13, 23, 0.7), transparent 70%),
+        #07050a;
+    }
+
+    /* Subtle Film Grain Overlay */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Glassmorphism Cards */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(26, 7, 14, 0.65), rgba(7, 5, 10, 0.78));
+      border: 1px solid rgba(230, 199, 141, 0.18);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(247, 242, 235, 0.08);
+    }
+
+    .glass-pill {
+      background: rgba(15, 7, 12, 0.72);
+      border: 1px solid rgba(230, 199, 141, 0.22);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Champagne Gold Text Gradient */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #f7f2eb 0%, #e6c78d 45%, #c9a45c 80%, #f3e1bd 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Glowing 2027 Display */
+    .year-glow {
+      text-shadow:
+        0 0 24px rgba(230, 199, 141, 0.45),
+        0 0 60px rgba(201, 164, 92, 0.28),
+        0 0 110px rgba(74, 21, 37, 0.6);
+    }
+
+    /* Champagne Button Shimmer */
+    .btn-champagne {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(230, 199, 141, 0.22), rgba(74, 21, 37, 0.55));
+      border: 1px solid rgba(230, 199, 141, 0.55);
+      box-shadow: 0 10px 35px rgba(201, 164, 92, 0.18), inset 0 1px 0 rgba(247, 242, 235, 0.25);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .btn-champagne::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, rgba(247, 242, 235, 0.28) 50%, transparent 80%);
+      transform: translateX(-120%);
+      transition: transform 0.85s ease;
+    }
+    .btn-champagne:hover {
+      transform: translateY(-2px) scale(1.02);
+      border-color: #f3e1bd;
+      box-shadow: 0 14px 45px rgba(230, 199, 141, 0.32), inset 0 1px 0 rgba(247, 242, 235, 0.4);
+    }
+    .btn-champagne:hover::before {
+      transform: translateX(120%);
+    }
+
+    /* Polaroid Frame Styling */
+    .polaroid {
+      background: linear-gradient(165deg, #f9f5ee 0%, #ede4d6 100%);
+      color: #2b0d17;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(230, 199, 141, 0.3);
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+      transform-origin: center center;
+    }
+    .polaroid:hover {
+      transform: rotate(0deg) translateY(-10px) scale(1.03) !important;
+      box-shadow: 0 32px 70px rgba(0, 0, 0, 0.8), 0 0 35px rgba(230, 199, 141, 0.22);
+      z-index: 20;
+    }
+
+    /* Wax Seal Styling */
+    .wax-seal {
+      background: radial-gradient(circle at 35% 30%, #7d253d 0%, #4a1525 55%, #2b0d17 100%);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55), inset 0 2px 4px rgba(230, 199, 141, 0.28), inset 0 -3px 6px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(230, 199, 141, 0.35);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Envelope 3D Flip */
+    .flip-card {
+      perspective: 1100px;
+    }
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-front, .flip-back {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Cinematic Veil Transition */
+    #cinematic-veil {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: radial-gradient(circle at center, rgba(230, 199, 141, 0.28), rgba(43, 13, 23, 0.95) 55%, #07050a 100%);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.8s ease;
+    }
+    #cinematic-veil.active {
+      opacity: 1;
+    }
+
+    /* Subtle Floating Animation */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.65; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.18); }
+    }
+    .animate-pulse-glow {
+      animation: pulseGlow 3.2s ease-in-out infinite;
+    }
+
+    /* Cursor Sparkle */
+    .cursor-sparkle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 100;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #f7f2eb 0%, #e6c78d 50%, transparent 100%);
+      transform: translate(-50%, -50%);
+      animation: sparkleFade 0.85s ease-out forwards;
+    }
+    @keyframes sparkleFade {
+      0% { opacity: 0.9; transform: translate(-50%, -50%) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, calc(-50% - 18px)) scale(0.1); }
+    }
+  </style>
+</head>
+
+<body class="selection:bg-champagne/30 selection:text-ivory">
+  <!-- Ambient Background & Subtle Film Grain -->
+  <div class="ambient-bg"></div>
+  <div class="grain-overlay"></div>
+
+  <!-- Fullscreen Starfield & Fireworks Canvas -->
+  <canvas id="universe-canvas" class="fixed inset-0 z-[2] pointer-events-none"></canvas>
+
+  <!-- Cinematic Transition Veil -->
+  <div id="cinematic-veil"></div>
+
+  <!-- Top Minimalist Header with Hidden Easter Egg Star -->
+  <header class="fixed top-0 left-0 right-0 z-40 px-4 sm:px-8 py-4 flex items-center justify-between pointer-events-none">
+    <a href="#welcome" class="pointer-events-auto glass-pill px-4 py-2 rounded-full flex items-center gap-2.5 text-xs tracking-[0.22em] uppercase text-champagne hover:border-champagne/60 transition">
+      <span class="font-script text-xl normal-case tracking-normal text-ivory leading-none">M</span>
+      <span class="hidden sm:inline">Malak &amp; Forever</span>
+    </a>
+
+    <div class="pointer-events-auto flex items-center gap-3">
+      <!-- Hidden Easter Egg Star -->
+      <button
+        id="easter-egg-btn"
+        type="button"
+        title="A quiet star in the sky..."
+        aria-label="Open secret star note"
+        class="w-9 h-9 rounded-full glass-pill flex items-center justify-center text-champagne hover:text-ivory hover:scale-110 transition animate-pulse-glow"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2l2.1 6.4L20.5 10l-6.4 2.1L12 18.5l-2.1-6.4L3.5 10l6.4-1.6L12 2z" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Side Chapter Indicator (Desktop) -->
+  <nav aria-label="Chapter Navigation" class="hidden lg:flex fixed right-6 top-1/2 -translate-y-1/2 z-40 flex-col items-end gap-3">
+    <a href="#welcome" data-nav="welcome" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">Prologue</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#letter" data-nav="letter" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">The Letter</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#memories" data-nav="memories" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">Memories</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#story" data-nav="story" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">Our Story</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#reasons" data-nav="reasons" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">365 Reasons</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#newyear" data-nav="newyear" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">2027</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#future" data-nav="future" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">Our Future</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+    <a href="#finale" data-nav="finale" class="nav-dot group flex items-center gap-3 text-[11px] tracking-[0.18em] uppercase text-ivory/40 hover:text-champagne transition">
+      <span class="opacity-0 group-hover:opacity-100 transition duration-300">Finale</span>
+      <span class="w-2.5 h-2.5 rounded-full border border-champagne/60 bg-transparent transition-all duration-300"></span>
+    </a>
+  </nav>
+
+  <!-- Mobile Bottom Navigation Pill -->
+  <nav aria-label="Mobile Navigation" class="lg:hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 glass-pill px-3 py-2 rounded-full flex items-center gap-2 text-[11px] text-ivory/80 max-w-[94vw] overflow-x-auto">
+    <a href="#letter" class="px-2.5 py-1 rounded-full hover:bg-champagne/20 whitespace-nowrap transition">Letter</a>
+    <a href="#memories" class="px-2.5 py-1 rounded-full hover:bg-champagne/20 whitespace-nowrap transition">Memories</a>
+    <a href="#story" class="px-2.5 py-1 rounded-full hover:bg-champagne/20 whitespace-nowrap transition">Story</a>
+    <a href="#reasons" class="px-2.5 py-1 rounded-full hover:bg-champagne/20 whitespace-nowrap transition">Reasons</a>
+    <a href="#newyear" class="px-2.5 py-1 rounded-full hover:bg-champagne/20 whitespace-nowrap transition">2027</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="relative z-10">
+
+    <!-- ==========================================
+         SECTION 1 — THE CINEMATIC WELCOME
+    =========================================== -->
+    <section id="welcome" class="relative min-h-screen flex flex-col items-center justify-center px-6 text-center overflow-hidden">
+      <div class="absolute w-[34rem] h-[34rem] rounded-full bg-burgundy-rich/35 blur-[120px] pointer-events-none"></div>
+
+      <div class="relative max-w-3xl mx-auto">
+        <p class="text-[11px] sm:text-xs tracking-[0.42em] uppercase text-champagne/90 mb-6 opacity-90">
+          A New Year’s 2027 Dedication
+        </p>
+
+        <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-light tracking-tight text-gold-gradient leading-[1.05] mb-6">
+          To My Malak<span class="italic font-normal">...</span>
+        </h1>
+
+        <p class="font-serif italic text-xl sm:text-2xl md:text-3xl text-ivory/85 font-light max-w-2xl mx-auto leading-relaxed mb-4">
+          Before the year ends, I have something special to show you.
+        </p>
+
+        <p class="text-xs sm:text-sm text-rose-dusty/80 tracking-wide mb-12">
+          “A Thousand Memories, One Beautiful Story, and a Thousand More Years to Come.”
+        </p>
+
+        <button
+          id="enter-universe-btn"
+          type="button"
+          class="btn-champagne px-8 sm:px-10 py-4 rounded-full text-sm sm:text-base tracking-[0.14em] uppercase text-ivory font-medium cursor-pointer"
+        >
+          Enter Our Little Universe ✨
+        </button>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-champagne/60 animate-float-slow">
+        <span class="text-[10px] tracking-[0.3em] uppercase">Scroll</span>
+        <div class="w-px h-10 bg-gradient-to-b from-champagne/70 to-transparent"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2 — A LETTER FROM MY HEART
+    =========================================== -->
+    <section id="letter" class="relative py-24 sm:py-32 px-5 sm:px-8">
+      <div class="max-w-4xl mx-auto reveal">
+        <div class="text-center mb-12">
+          <span class="text-[11px] tracking-[0.38em] uppercase text-champagne/80">Chapter I · From My Heart</span>
+          <h2 class="font-serif text-3xl sm:text-5xl md:text-6xl font-light text-gold-gradient mt-4 leading-tight">
+            Words I Wish I Could Put Into a Thousand Letters...
+          </h2>
+        </div>
+
+        <div class="glass-card rounded-3xl p-7 sm:p-12 md:p-16 relative">
+          <!-- Decorative Wax Seal -->
+          <div class="wax-seal w-14 h-14 rounded-full flex items-center justify-center absolute -top-7 left-1/2 -translate-x-1/2 text-champagne font-script text-2xl">
+            M
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-8 pt-4 border-b border-champagne/15 pb-4">
+            <span class="font-script text-3xl sm:text-4xl text-champagne">Dearest Malak,</span>
+            <div class="flex items-center gap-2">
+              <button id="read-all-btn" type="button" class="text-[11px] tracking-[0.18em] uppercase px-3.5 py-1.5 rounded-full border border-champagne/30 text-champagne hover:bg-champagne/15 transition">
+                Read All
+              </button>
+              <button id="edit-letter-btn" type="button" class="text-[11px] tracking-[0.18em] uppercase px-3.5 py-1.5 rounded-full border border-rose-dusty/40 text-ivory/80 hover:bg-rose-dusty/15 transition">
+                Edit Letter
+              </button>
+            </div>
+          </div>
+
+          <!-- Animated Letter Display -->
+          <div id="letter-display" class="font-serif text-xl sm:text-2xl leading-[1.9] text-ivory/90 whitespace-pre-line min-h-[220px]"></div>
+
+          <!-- Interactive Editor (Hidden by Default) -->
+          <div id="letter-editor-wrap" class="hidden space-y-4">
+            <textarea
+              id="letter-textarea"
+              rows="10"
+              class="w-full rounded-2xl bg-midnight/80 border border-champagne/30 p-5 text-ivory font-serif text-xl leading-relaxed focus:outline-none focus:border-champagne transition"
+              placeholder="Write your heartfelt letter to Malak here..."
+            ></textarea>
+            <div class="flex items-center justify-end gap-3">
+              <button id="cancel-letter-btn" type="button" class="px-5 py-2 rounded-full text-xs tracking-[0.18em] uppercase text-ivory/70 hover:text-ivory transition">
+                Cancel
+              </button>
+              <button id="save-letter-btn" type="button" class="btn-champagne px-6 py-2.5 rounded-full text-xs tracking-[0.18em] uppercase text-ivory">
+                Save Letter
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-10 pt-6 border-t border-champagne/15 flex items-end justify-between flex-wrap gap-4">
+            <p class="text-xs tracking-[0.22em] uppercase text-champagne/60">Casablanca · December 2026</p>
+            <p class="font-script text-3xl text-champagne">Forever Yours ❤️</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3 — OUR MEMORIES GALLERY
+    =========================================== -->
+    <section id="memories" class="relative py-24 sm:py-32 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-[11px] tracking-[0.38em] uppercase text-champagne/80">Chapter II · Museum of Us</span>
+          <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-light text-gold-gradient mt-4">
+            Our Memories Gallery
+          </h2>
+          <p class="text-ivory/70 text-sm sm:text-base mt-4 leading-relaxed">
+            Every frame here is reserved for our real moments—portraits, car selfies, late-night laughs, and shared worlds. Click any Polaroid to view it fullscreen.
+          </p>
+        </div>
+
+        <!-- Polaroid Grid -->
+        <div id="polaroid-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12 pt-4">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4 — OUR STORY, CHAPTER BY CHAPTER
+    =========================================== -->
+    <section id="story" class="relative py-24 sm:py-32 px-5 sm:px-8">
+      <div class="max-w-5xl mx-auto reveal">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span class="text-[11px] tracking-[0.38em] uppercase text-champagne/80">Chapter III · Illustrated Storybook</span>
+          <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-light text-gold-gradient mt-4">
+            Our Story, Chapter by Chapter
+          </h2>
+          <p class="text-ivory/70 text-sm sm:text-base mt-4">
+            A timeline designed to hold every milestone of our journey. Edit any chapter title or note directly to make it purely ours.
+          </p>
+        </div>
+
+        <div class="relative">
+          <!-- Central Vertical Gold Line -->
+          <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 bg-gradient-to-b from-transparent via-champagne/40 to-transparent"></div>
+
+          <div id="timeline-container" class="space-y-12 md:space-y-16">
+            <!-- Populated dynamically by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5 — 365 REASONS TO SMILE
+    =========================================== -->
+    <section id="reasons" class="relative py-24 sm:py-32 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-[11px] tracking-[0.38em] uppercase text-champagne/80">Chapter IV · Little Love Notes</span>
+          <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-light text-gold-gradient mt-4">
+            365 Reasons to Smile
+          </h2>
+          <p class="text-ivory/70 text-sm sm:text-base mt-4">
+            Click any wax-sealed envelope to unfold a quiet reminder of why you mean the world to me.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-4">
+            <span class="glass-pill px-4 py-2 rounded-full text-xs tracking-[0.18em] uppercase text-champagne">
+              Opened: <strong id="opened-count" class="text-ivory">0</strong> / <span id="total-reasons">9</span>
+            </span>
+            <button id="shuffle-reasons-btn" type="button" class="btn-champagne px-5 py-2 rounded-full text-xs tracking-[0.18em] uppercase text-ivory cursor-pointer">
+              Draw Another Reason ✨
+            </button>
+          </div>
+        </div>
+
+        <div id="reasons-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6 — A NEW YEAR, A NEW CHAPTER
+    =========================================== -->
+    <section id="newyear" class="relative py-28 sm:py-36 px-5 sm:px-8 text-center overflow-hidden">
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+        <div class="w-[38rem] h-[38rem] rounded-full bg-champagne/10 blur-[140px]"></div>
+      </div>
+
+      <div class="relative max-w-4xl mx-auto reveal">
+        <span class="text-[11px] tracking-[0.42em] uppercase text-champagne/90">Chapter V · Midnight Celebration</span>
+
+        <h2 class="font-display text-7xl sm:text-9xl md:text-[10rem] font-semibold tracking-tight text-gold-gradient year-glow leading-none my-4 select-none cursor-pointer" id="year-centerpiece" title="Click for golden fireworks!">
+          2027
+        </h2>
+
+        <!-- Countdown Timer -->
+        <div id="countdown-wrap" class="grid grid-cols-4 gap-3 sm:gap-5 max-w-xl mx-auto my-10">
+          <div class="glass-card rounded-2xl p-4 sm:p-5">
+            <div id="cd-days" class="font-serif text-3xl sm:text-5xl text-champagne font-light">00</div>
+            <div class="text-[10px] tracking-[0.25em] uppercase text-ivory/60 mt-1">Days</div>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5">
+            <div id="cd-hours" class="font-serif text-3xl sm:text-5xl text-champagne font-light">00</div>
+            <div class="text-[10px] tracking-[0.25em] uppercase text-ivory/60 mt-1">Hours</div>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5">
+            <div id="cd-mins" class="font-serif text-3xl sm:text-5xl text-champagne font-light">00</div>
+            <div class="text-[10px] tracking-[0.25em] uppercase text-ivory/60 mt-1">Minutes</div>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5">
+            <div id="cd-secs" class="font-serif text-3xl sm:text-5xl text-champagne font-light">00</div>
+            <div class="text-[10px] tracking-[0.25em] uppercase text-ivory/60 mt-1">Seconds</div>
+          </div>
+        </div>
+
+        <p class="font-serif italic text-2xl sm:text-3xl text-ivory/90 max-w-2xl mx-auto leading-relaxed mb-10">
+          “Another year begins, and if there is one thing I wish for, it is to keep writing our story together.”
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <button id="unlock-wish-btn" type="button" class="btn-champagne px-8 py-4 rounded-full text-sm tracking-[0.16em] uppercase text-ivory cursor-pointer">
+            Unlock My New Year’s Wish
+          </button>
+          <button id="launch-fireworks-btn" type="button" class="glass-pill px-6 py-4 rounded-full text-xs tracking-[0.2em] uppercase text-champagne hover:border-champagne/60 transition cursor-pointer">
+            Light the Sky ✦
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 7 — OUR FUTURE
+    =========================================== -->
+    <section id="future" class="relative py-24 sm:py-32 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto reveal">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-[11px] tracking-[0.38em] uppercase text-champagne/80">Chapter VI · Constellation of Dreams</span>
+          <h2 class="font-serif text-3xl sm:text-5xl md:text-6xl font-light text-gold-gradient mt-4 leading-tight">
+            To All the Beautiful Chapters We Haven’t Written Yet...
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass-card rounded-3xl p-8 hover:border-champagne/50 transition duration-500 group">
+            <div class="w-10 h-10 rounded-full border border-champagne/40 flex items-center justify-center text-champagne mb-5 group-hover:scale-110 transition">✦</div>
+            <h3 class="font-serif text-2xl text-ivory mb-3">Quiet Mornings</h3>
+            <p class="text-sm text-ivory/70 leading-relaxed">Slow coffees, soft sunlight, and the peace of knowing we are building a home filled with warmth and kindness.</p>
+          </div>
+          <div class="glass-card rounded-3xl p-8 hover:border-champagne/50 transition duration-500 group">
+            <div class="w-10 h-10 rounded-full border border-champagne/40 flex items-center justify-center text-champagne mb-5 group-hover:scale-110 transition">☾</div>
+            <h3 class="font-serif text-2xl text-ivory mb-3">Midnight Conversations</h3>
+            <p class="text-sm text-ivory/70 leading-relaxed">A thousand more late-night talks, shared dreams, silly stickers, and laughing until we lose track of time.</p>
+          </div>
+          <div class="glass-card rounded-3xl p-8 hover:border-champagne/50 transition duration-500 group">
+            <div class="w-10 h-10 rounded-full border border-champagne/40 flex items-center justify-center text-champagne mb-5 group-hover:scale-110 transition">✧</div>
+            <h3 class="font-serif text-2xl text-ivory mb-3">Uncharted Places</h3>
+            <p class="text-sm text-ivory/70 leading-relaxed">New cities, seaside sunsets, and collecting photographs together from every corner of the map we dream about.</p>
+          </div>
+          <div class="glass-card rounded-3xl p-8 hover:border-champagne/50 transition duration-500 group">
+            <div class="w-10 h-10 rounded-full border border-champagne/40 flex items-center justify-center text-champagne mb-5 group-hover:scale-110 transition">◈</div>
+            <h3 class="font-serif text-2xl text-ivory mb-3">Growing Side by Side</h3>
+            <p class="text-sm text-ivory/70 leading-relaxed">Supporting each other’s ambitions, celebrating every victory, and standing gently together through every season.</p>
+          </div>
+          <div class="glass-card rounded-3xl p-8 hover:border-champagne/50 transition duration-500 group">
+            <div class="w-10 h-10 rounded-full border border-champagne/40 flex items-center justify-center text-champagne mb-5 group-hover:scale-110 transition">✺</div>
+            <h3 class="font-serif text-2xl text-ivory mb-3">Little Traditions</h3>
+            <p class="text-sm text-ivory/70 leading-relaxed">Turning ordinary weekends into rituals, saving our favorite songs, and welcoming every New Year hand in hand.</p>
+          </div>
+          <div class="glass-card rounded-3xl p-8 hover:border-champagne/50 transition duration-500 group">
+            <div class="w-10 h-10 rounded-full border border-champagne/40 flex items-center justify-center text-champagne mb-5 group-hover:scale-110 transition">♡</div>
+            <h3 class="font-serif text-2xl text-ivory mb-3">A Lifetime Promise</h3>
+            <p class="text-sm text-ivory/70 leading-relaxed">Choosing you—patiently, gratefully, and wholeheartedly—not just for 2027, but for every year that follows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 8 — THE FINAL SURPRISE
+    =========================================== -->
+    <section id="finale" class="relative min-h-[85vh] flex flex-col items-center justify-center px-6 py-28 text-center">
+      <div class="max-w-3xl mx-auto reveal">
+        <div class="w-16 h-px bg-gradient-to-r from-transparent via-champagne to-transparent mx-auto mb-10"></div>
+
+        <h2 class="font-serif text-5xl sm:text-7xl font-light text-gold-gradient mb-6">
+          Happy New Year, Malak.
+        </h2>
+
+        <p class="font-serif italic text-xl sm:text-3xl text-ivory/85 leading-relaxed mb-10">
+          Thank you for being a beautiful part of my story. If life is a book, I hope we get to write many more chapters together.
+        </p>
+
+        <div class="space-y-2 mb-12">
+          <p class="text-xs tracking-[0.32em] uppercase text-rose-dusty">With all my love,</p>
+          <p class="font-script text-4xl sm:text-5xl text-champagne">Your future husband. ❤️</p>
+        </div>
+
+        <button id="replay-btn" type="button" class="glass-pill px-7 py-3 rounded-full text-xs tracking-[0.22em] uppercase text-champagne hover:border-champagne transition cursor-pointer">
+          Replay Our Universe ↑
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       MODALS: LIGHTBOX, NEW YEAR WISH, EASTER EGG
+  =========================================== -->
+
+  <!-- Fullscreen Photo Lightbox -->
+  <div id="lightbox" class="fixed inset-0 z-50 bg-midnight/95 backdrop-blur-xl hidden items-center justify-center p-4 sm:p-8">
+    <button id="lb-close" type="button" aria-label="Close viewer" class="absolute top-5 right-5 w-11 h-11 rounded-full glass-pill flex items-center justify-center text-ivory hover:text-champagne transition text-2xl">
+      &times;
+    </button>
+    <button id="lb-prev" type="button" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full glass-pill flex items-center justify-center text-ivory hover:text-champagne transition text-xl">
+      ‹
+    </button>
+    <button id="lb-next" type="button" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full glass-pill flex items-center justify-center text-ivory hover:text-champagne transition text-xl">
+      ›
+    </button>
+
+    <div class="max-w-3xl w-full text-center">
+      <div id="lb-media-wrap" class="max-h-[70vh] flex items-center justify-center mb-5 rounded-2xl overflow-hidden border border-champagne/25 bg-burgundy-deep/40"></div>
+      <div class="flex items-center justify-center gap-4 mb-3">
+        <button id="lb-rotate" type="button" class="glass-pill px-4 py-1.5 rounded-full text-[11px] tracking-[0.2em] uppercase text-champagne hover:border-champagne transition cursor-pointer inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+          </svg>
+          Rotate 90°
+        </button>
+      </div>
+      <h3 id="lb-caption" class="font-serif italic text-2xl text-ivory"></h3>
+    </div>
+  </div>
+
+  <!-- Hidden New Year's Wish Modal -->
+  <div id="wish-modal" class="fixed inset-0 z-50 bg-midnight/85 backdrop-blur-md hidden items-center justify-center p-5">
+    <div class="glass-card rounded-3xl max-w-lg w-full p-8 sm:p-10 text-center relative border border-champagne/40">
+      <button id="wish-close" type="button" class="absolute top-4 right-4 text-ivory/60 hover:text-champagne text-2xl leading-none">&times;</button>
+      <div class="wax-seal w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-5 text-champagne text-lg">✦</div>
+      <h3 class="font-serif text-3xl sm:text-4xl text-gold-gradient mb-4">My Secret Wish for 2027</h3>
+      <p class="font-serif italic text-xl text-ivory/90 leading-relaxed mb-6">
+        May every door that brings you peace open effortlessly. May your smile stay bright, your heart stay light, and may we keep choosing each other—today, in 2027, and for a thousand more years to come.
+      </p>
+      <p class="font-script text-3xl text-champagne">Always yours, Malak.</p>
+    </div>
+  </div>
+
+  <!-- Hidden Easter Egg Star Modal -->
+  <div id="easter-modal" class="fixed inset-0 z-50 bg-midnight/85 backdrop-blur-md hidden items-center justify-center p-5">
+    <div class="glass-card rounded-3xl max-w-md w-full p-8 text-center relative border border-champagne/40">
+      <button id="easter-close" type="button" class="absolute top-4 right-4 text-ivory/60 hover:text-champagne text-2xl leading-none">&times;</button>
+      <p class="text-[11px] tracking-[0.3em] uppercase text-champagne mb-3">You Found the Hidden Star</p>
+      <p class="font-serif italic text-2xl text-ivory leading-relaxed">
+        “Even in a sky of a billion stars, my eyes would still look for you first.”
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ==========================================================
+         1. CANVAS STARFIELD & GOLDEN FIREWORKS
+      =========================================================== */
+      const canvas = document.getElementById('universe-canvas');
+      const ctx = canvas.getContext('2d');
+      let width = 0;
+      let height = 0;
+      const stars = [];
+      const particles = [];
+
+      function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+
+      function initStars() {
+        stars.length = 0;
+        const count = Math.min(180, Math.floor((window.innerWidth * window.innerHeight) / 8000));
+        for (let i = 0; i < count; i++) {
+          stars.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: Math.random() * 1.5 + 0.3,
+            alpha: Math.random() * 0.7 + 0.2,
+            speed: Math.random() * 0.015 + 0.004,
+            phase: Math.random() * Math.PI * 2,
+            hue: Math.random() > 0.3 ? '#f7f2eb' : '#e6c78d'
+          });
+        }
+      }
+
+      function spawnFirework(x, y) {
+        const colors = ['#e6c78d', '#f3e1bd', '#f7f2eb', '#d4a5a5', '#c9a45c'];
+        const count = 48;
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.2;
+          const speed = Math.random() * 3.8 + 1.4;
+          particles.push({
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            alpha: 1,
+            decay: Math.random() * 0.015 + 0.012,
+            r: Math.random() * 2.2 + 0.8,
+            color: colors[Math.floor(Math.random() * colors.length)]
+          });
+        }
+      }
+
+      function animateCanvas(t) {
+        ctx.clearRect(0, 0, width, height);
+
+        // Twinkling stars
+        for (const s of stars) {
+          const twinkle = 0.4 + 0.6 * Math.abs(Math.sin(t * 0.001 * (s.speed * 100) + s.phase));
+          ctx.globalAlpha = s.alpha * twinkle;
+          ctx.fillStyle = s.hue;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Firework particles
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.045; // soft gravity
+          p.vx *= 0.985;
+          p.alpha -= p.decay;
+          if (p.alpha <= 0) {
+            particles.splice(i, 1);
+            continue;
+          }
+          ctx.globalAlpha = p.alpha;
+          ctx.fillStyle = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(animateCanvas);
+      }
+
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+        initStars();
+      });
+
+      /* ==========================================================
+         2. CINEMATIC ENTER & CURSOR SPARKLES
+      =========================================================== */
+      const veil = document.getElementById('cinematic-veil');
+      document.getElementById('enter-universe-btn').addEventListener('click', () => {
+        veil.classList.add('active');
+        spawnFirework(width * 0.5, height * 0.42);
+        setTimeout(() => {
+          document.getElementById('letter').scrollIntoView({ behavior: 'smooth' });
+        }, 320);
+        setTimeout(() => {
+          veil.classList.remove('active');
+        }, 850);
+      });
+
+      document.getElementById('replay-btn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Subtle Cursor Sparkle Trail (Desktop only)
+      if (window.matchMedia('(pointer: fine)').matches) {
+        let lastSparkle = 0;
+        window.addEventListener('mousemove', (e) => {
+          const now = Date.now();
+          if (now - lastSparkle < 55) return;
+          lastSparkle = now;
+          const dot = document.createElement('div');
+          dot.className = 'cursor-sparkle';
+          const size = Math.random() * 5 + 3;
+          dot.style.width = size + 'px';
+          dot.style.height = size + 'px';
+          dot.style.left = e.clientX + 'px';
+          dot.style.top = e.clientY + 'px';
+          document.body.appendChild(dot);
+          setTimeout(() => dot.remove(), 850);
+        });
+      }
+
+      /* ==========================================================
+         3. SECTION 2 — EDITABLE LOVE LETTER + GRADUAL REVEAL
+      =========================================================== */
+      const STORAGE_KEY_LETTER = 'malak_2027_love_letter';
+      const defaultLetter = `My Malak,
+
+I don't know how to begin a letter that has been writing itself in my head since the start of this year — long before I ever found the courage to say it out loud.
+
+It wasn't a single dramatic flash that gave you away; it was the quiet accumulation of you. It was the way your voice softens the noise of a long day, the small details you notice without making a fuss, the warmth in your eyes, and how even a simple laugh from you can turn an ordinary hour into something I want to replay forever. Somewhere between those tiny moments, I stopped just admiring you from afar and realized you had become the place my thoughts naturally rest.
+
+I spent the first months of 2026 carrying this feeling quietly, terrified of saying it and changing everything, more terrified of staying silent and losing the chance. And then one day I couldn't hold it in anymore.
+
+When the words finally left my chest, my hands felt unsteady and my heart was racing louder than I thought was possible—every second before your answer stretched like a lifetime. Seeing the surprise and softness on your face, hearing you meet me there instead of turning away, felt like stepping out of the cold into a room that had been lit for us all along.
+
+Since then, every day with you has felt like its own small miracle.
+
+I love you, Malak. Today, tomorrow, and into every year we haven't lived yet.`;
+
+      let letterText = localStorage.getItem(STORAGE_KEY_LETTER) || defaultLetter;
+      const letterDisplay = document.getElementById('letter-display');
+      const letterEditorWrap = document.getElementById('letter-editor-wrap');
+      const letterTextarea = document.getElementById('letter-textarea');
+      let typingTimer = null;
+      let letterStarted = false;
+
+      function startTypewriter() {
+        clearInterval(typingTimer);
+        let idx = 0;
+        letterDisplay.textContent = '';
+        typingTimer = setInterval(() => {
+          idx += 2;
+          letterDisplay.textContent = letterText.slice(0, idx);
+          if (idx >= letterText.length) {
+            clearInterval(typingTimer);
+          }
+        }, 20);
+      }
+
+      document.getElementById('read-all-btn').addEventListener('click', () => {
+        clearInterval(typingTimer);
+        letterDisplay.textContent = letterText;
+      });
+
+      document.getElementById('edit-letter-btn').addEventListener('click', () => {
+        clearInterval(typingTimer);
+        letterTextarea.value = letterText;
+        letterDisplay.classList.add('hidden');
+        letterEditorWrap.classList.remove('hidden');
+      });
+
+      document.getElementById('cancel-letter-btn').addEventListener('click', () => {
+        letterEditorWrap.classList.add('hidden');
+        letterDisplay.classList.remove('hidden');
+        letterDisplay.textContent = letterText;
+      });
+
+      document.getElementById('save-letter-btn').addEventListener('click', () => {
+        const val = letterTextarea.value.trim();
+        if (val) {
+          letterText = val;
+          localStorage.setItem(STORAGE_KEY_LETTER, letterText);
+        }
+        letterEditorWrap.classList.add('hidden');
+        letterDisplay.classList.remove('hidden');
+        letterDisplay.textContent = letterText;
+      });
+
+      /* ==========================================================
+         4. SECTION 3 — POLAROID MEMORIES GALLERY + LIGHTBOX
+      =========================================================== */
+      const STORAGE_KEY_ROTATIONS = 'malak_2027_photo_rotations';
+      let savedRotations = {};
+      try {
+        savedRotations = JSON.parse(localStorage.getItem(STORAGE_KEY_ROTATIONS) || '{}');
+      } catch (err) {
+        savedRotations = {};
+      }
+
+      const memories = [
+        { id: 1, caption: 'A7san tabiba', rotate: '-2.5deg', src: './photo1.jpg', fileHint: 'photo1.jpg', rotation: savedRotations[1] || 0 },
+        { id: 2, caption: 'angel fallen from the sky', rotate: '2deg', src: './photo2.jpg', fileHint: 'photo2.jpg', rotation: savedRotations[2] || 0 },
+        { id: 3, caption: 'Our nuerosurgeon baby girl', rotate: '-1.5deg', src: './photo3.jpg', fileHint: 'photo3.jpg', rotation: savedRotations[3] || 0 },
+        { id: 4, caption: 'Cuttie pattotie ham ham ham', rotate: '2.5deg', src: './photo4.jpg', fileHint: 'photo4.jpg', rotation: savedRotations[4] || 0 },
+        { id: 5, caption: 'Have fun in roblox', rotate: '-2deg', src: './photo5.jpg', fileHint: 'photo5.jpg', rotation: savedRotations[5] || 0 },
+        { id: 6, caption: 'The cuttest ever', rotate: '1.5deg', src: './photo6.jpg', fileHint: 'photo6.jpg', rotation: savedRotations[6] || 0 }
+      ];
+
+      function saveRotation(id, deg) {
+        savedRotations[id] = deg;
+        try {
+          localStorage.setItem(STORAGE_KEY_ROTATIONS, JSON.stringify(savedRotations));
+        } catch (err) {
+          // Ignore storage quota issues
+        }
+      }
+
+      function rotateMemory(index) {
+        const m = memories[index];
+        m.rotation = ((m.rotation || 0) + 90) % 360;
+        saveRotation(m.id, m.rotation);
+        renderGallery();
+        if (!lightbox.classList.contains('hidden') && currentLbIdx === index) {
+          updateLightbox();
+        }
+      }
+
+      const polaroidGrid = document.getElementById('polaroid-grid');
+
+      function renderGallery() {
+        polaroidGrid.innerHTML = '';
+        memories.forEach((m, index) => {
+          const card = document.createElement('div');
+          card.className = 'polaroid rounded-sm p-3.5 pb-6 flex flex-col cursor-pointer relative h-full';
+          card.style.transform = `rotate(${m.rotate})`;
+
+          const rot = m.rotation || 0;
+          const isSideways = rot === 90 || rot === 270;
+          const imgTransform = isSideways
+            ? `transform: rotate(${rot}deg) scale(1.25);`
+            : `transform: rotate(${rot}deg);`;
+
+          const photoArea = m.src
+            ? `<div class="w-full aspect-[4/5] overflow-hidden rounded-[2px] bg-[#1a070e] relative">
+                 <img src="${m.src}" alt="${m.caption}" class="w-full h-full object-cover object-top transition-transform duration-300" style="${imgTransform}" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                 <div class="hidden w-full h-full absolute inset-0 bg-gradient-to-br from-[#2b0d17] via-[#1a070e] to-[#07050a] flex flex-col items-center justify-center text-center p-5 border border-champagne/25">
+                   <span class="text-champagne/70 text-2xl mb-2">✦</span>
+                   <p class="font-serif italic text-ivory/80 text-base">Place ${m.fileHint || 'photo.jpg'} in the same folder</p>
+                   <p class="text-[10px] tracking-[0.22em] uppercase text-champagne/50 mt-1">or click “Replace” to preview</p>
+                 </div>
+               </div>`
+            : `<div class="w-full aspect-[4/5] rounded-[2px] bg-gradient-to-br from-[#2b0d17] via-[#1a070e] to-[#07050a] flex flex-col items-center justify-center text-center p-5 border border-champagne/25">
+                 <span class="text-champagne/70 text-2xl mb-2">✦</span>
+                 <p class="font-serif italic text-ivory/80 text-base">Place ${m.fileHint || 'photo.jpg'} in the same folder</p>
+                 <p class="text-[10px] tracking-[0.22em] uppercase text-champagne/50 mt-1">Portrait · Selfie · Memory</p>
+               </div>`;
+
+          card.innerHTML = `
+            <div class="relative overflow-hidden group" data-view-idx="${index}">
+              ${photoArea}
+              <div class="absolute top-2.5 right-2.5 flex items-center gap-1.5" onclick="event.stopPropagation()">
+                <button
+                  type="button"
+                  data-rotate-idx="${index}"
+                  title="Rotate 90°"
+                  aria-label="Rotate photo 90 degrees"
+                  class="bg-midnight/80 backdrop-blur-sm text-champagne text-[10px] p-1.5 rounded-full opacity-90 hover:bg-burgundy transition cursor-pointer"
+                >
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                  </svg>
+                </button>
+                <label class="bg-midnight/80 backdrop-blur-sm text-champagne text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full opacity-90 hover:bg-burgundy transition cursor-pointer">
+                  ${m.src ? 'Replace' : 'Upload'}
+                  <input type="file" accept="image/*" class="hidden" data-replace-idx="${index}" />
+                </label>
+              </div>
+            </div>
+            <div class="pt-4 text-center px-1 mt-auto">
+              <p class="font-serif italic text-xl text-burgundy leading-snug">${m.caption}</p>
+            </div>
+          `;
+
+          card.querySelector('[data-view-idx]').addEventListener('click', () => openLightbox(index));
+          card.querySelector('[data-rotate-idx]').addEventListener('click', () => rotateMemory(index));
+          card.querySelector('[data-replace-idx]').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+              memories[index].src = ev.target.result;
+              renderGallery();
+            };
+            reader.readAsDataURL(file);
+          });
+
+          polaroidGrid.appendChild(card);
+        });
+      }
+
+      // Lightbox Logic
+      const lightbox = document.getElementById('lightbox');
+      const lbMediaWrap = document.getElementById('lb-media-wrap');
+      const lbCaption = document.getElementById('lb-caption');
+      let currentLbIdx = 0;
+
+      function openLightbox(idx) {
+        currentLbIdx = idx;
+        updateLightbox();
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      }
+
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      }
+
+      function updateLightbox() {
+        const m = memories[currentLbIdx];
+        const rot = m.rotation || 0;
+        lbMediaWrap.innerHTML = m.src
+          ? `<img src="${m.src}" alt="${m.caption}" class="max-h-[65vh] w-auto object-contain transition-transform duration-300" style="transform: rotate(${rot}deg);" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+             <div class="hidden p-16 text-center"><p class="font-serif italic text-2xl text-ivory/80">${m.caption}</p><p class="text-xs text-champagne/60 mt-2">Place ${m.fileHint || 'photo.jpg'} in the same folder as index.html to view it here.</p></div>`
+          : `<div class="p-16 text-center"><p class="font-serif italic text-2xl text-ivory/80">${m.caption}</p><p class="text-xs text-champagne/60 mt-2">Upload a photo to see it here in fullscreen.</p></div>`;
+        lbCaption.textContent = m.caption;
+      }
+
+      document.getElementById('lb-close').addEventListener('click', closeLightbox);
+      document.getElementById('lb-rotate').addEventListener('click', () => rotateMemory(currentLbIdx));
+      document.getElementById('lb-prev').addEventListener('click', () => {
+        currentLbIdx = (currentLbIdx - 1 + memories.length) % memories.length;
+        updateLightbox();
+      });
+      document.getElementById('lb-next').addEventListener('click', () => {
+        currentLbIdx = (currentLbIdx + 1) % memories.length;
+        updateLightbox();
+      });
+      window.addEventListener('keydown', (e) => {
+        if (lightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') {
+          currentLbIdx = (currentLbIdx - 1 + memories.length) % memories.length;
+          updateLightbox();
+        }
+        if (e.key === 'ArrowRight') {
+          currentLbIdx = (currentLbIdx + 1) % memories.length;
+          updateLightbox();
+        }
+      });
+
+      /* ==========================================================
+         5. SECTION 4 — STORYBOOK TIMELINE (NO DATES)
+      =========================================================== */
+      const chapters = [
+        { num: 'Chapter I', title: 'Where Our Story Began', desc: '[Add the memory of how you first met or started talking—your favorite little detail.]' },
+        { num: 'Chapter II', title: 'The Conversations That Never Ended', desc: '[Add a note about the late-night chats, inside jokes, and moments that brought you closer.]' },
+        { num: 'Chapter III', title: 'Moments Worth Keeping Forever', desc: '[Add a favorite shared outing, selfie, or quiet day you wish you could relive.]' },
+        { num: 'Chapter IV', title: 'Stepping Into a New Year Together', desc: 'Here is to everything we have built and every beautiful chapter still waiting for us.' }
+      ];
+
+      const timelineContainer = document.getElementById('timeline-container');
+      chapters.forEach((ch, i) => {
+        const isRight = i % 2 === 1;
+        const row = document.createElement('div');
+        row.className = `relative flex flex-col md:flex-row items-center ${isRight ? 'md:flex-row-reverse' : ''} gap-6 md:gap-12`;
+        row.innerHTML = `
+          <div class="w-full md:w-1/2">
+            <div class="glass-card rounded-3xl p-7 sm:p-8 hover:border-champagne/45 transition">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] tracking-[0.28em] uppercase text-champagne">${ch.num}</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl text-ivory mb-3">${ch.title}</h3>
+              <p class="text-sm text-ivory/75 leading-relaxed">${ch.desc}</p>
+            </div>
+          </div>
+          <div class="hidden md:flex w-4 h-4 rounded-full bg-champagne shadow-[0_0_20px_rgba(230,199,141,0.75)] shrink-0 z-10"></div>
+          <div class="hidden md:block w-1/2"></div>
+        `;
+        timelineContainer.appendChild(row);
+      });
+
+      /* ==========================================================
+         6. SECTION 5 — 365 REASONS TO SMILE (FLIP ENVELOPES)
+      =========================================================== */
+      const reasons = [
+        'The quiet warmth and kindness you carry everywhere you go.',
+        'How your smile can turn an ordinary day into my favorite memory.',
+        'Your patience, grace, and the sincerity of your heart.',
+        'The way talking to you instantly feels like coming home.',
+        'Every silly laugh and little sticker we trade at midnight.',
+        'Your strength and beauty—both inside and out.',
+        'How deeply you care about the people you love.',
+        'The peace I feel just knowing you are in my life.',
+        'Because out of everyone in this world, I get to dream about a future with you.'
+      ];
+
+      const reasonsGrid = document.getElementById('reasons-grid');
+      const openedSet = new Set();
+      document.getElementById('total-reasons').textContent = reasons.length;
+
+      function renderReasons(list) {
+        reasonsGrid.innerHTML = '';
+        list.forEach((text, i) => {
+          const card = document.createElement('div');
+          card.className = 'flip-card h-48 cursor-pointer';
+          card.innerHTML = `
+            <div class="flip-inner">
+              <div class="flip-front glass-card rounded-3xl p-6 flex flex-col items-center justify-center text-center">
+                <div class="wax-seal w-11 h-11 rounded-full flex items-center justify-center text-champagne font-script text-xl mb-3">M</div>
+                <span class="text-[11px] tracking-[0.26em] uppercase text-champagne/80">Note #${String(i + 1).padStart(2, '0')}</span>
+                <span class="text-xs text-ivory/50 mt-1">Tap to open</span>
+              </div>
+              <div class="flip-back glass-card rounded-3xl p-6 flex items-center justify-center text-center border border-champagne/45">
+                <p class="font-serif italic text-xl text-ivory leading-relaxed">“${text}”</p>
+              </div>
+            </div>
+          `;
+          card.addEventListener('click', () => {
+            card.classList.toggle('flipped');
+            openedSet.add(text);
+            document.getElementById('opened-count').textContent = openedSet.size;
+          });
+          reasonsGrid.appendChild(card);
+        });
+      }
+
+      document.getElementById('shuffle-reasons-btn').addEventListener('click', () => {
+        const shuffled = [...reasons].sort(() => Math.random() - 0.5);
+        renderReasons(shuffled);
+      });
+
+      /* ==========================================================
+         7. SECTION 6 — 2027 COUNTDOWN & FIREWORKS
+      =========================================================== */
+      const targetDate = new Date('2027-01-01T00:00:00').getTime();
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetDate - now;
+        if (diff <= 0) {
+          document.getElementById('countdown-wrap').innerHTML = `
+            <div class="col-span-4 glass-card rounded-2xl p-6">
+              <p class="font-serif italic text-3xl text-champagne">Happy New Year 2027, My Malak ✨</p>
+            </div>`;
+          return;
+        }
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const m = Math.floor((diff / (1000 * 60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+        document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+        document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+        document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+        document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+      }
+
+      function burstCelebration() {
+        spawnFirework(width * 0.3, height * 0.32);
+        setTimeout(() => spawnFirework(width * 0.7, height * 0.28), 220);
+        setTimeout(() => spawnFirework(width * 0.5, height * 0.4), 450);
+      }
+
+      document.getElementById('launch-fireworks-btn').addEventListener('click', burstCelebration);
+      document.getElementById('year-centerpiece').addEventListener('click', burstCelebration);
+
+      // Wish Modal
+      const wishModal = document.getElementById('wish-modal');
+      document.getElementById('unlock-wish-btn').addEventListener('click', () => {
+        burstCelebration();
+        wishModal.classList.remove('hidden');
+        wishModal.classList.add('flex');
+      });
+      document.getElementById('wish-close').addEventListener('click', () => {
+        wishModal.classList.add('hidden');
+        wishModal.classList.remove('flex');
+      });
+
+      // Easter Egg Modal
+      const easterModal = document.getElementById('easter-modal');
+      document.getElementById('easter-egg-btn').addEventListener('click', () => {
+        easterModal.classList.remove('hidden');
+        easterModal.classList.add('flex');
+      });
+      document.getElementById('easter-close').addEventListener('click', () => {
+        easterModal.classList.add('hidden');
+        easterModal.classList.remove('flex');
+      });
+
+      /* ==========================================================
+         8. SCROLL REVEAL & NAV HIGHLIGHT
+      =========================================================== */
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            if (entry.target.closest('#letter') && !letterStarted) {
+              letterStarted = true;
+              startTypewriter();
+            }
+          }
+        });
+      }, { threshold: 0.15 });
+
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      /* ==========================================================
+         INITIALIZE ON LOAD
+      =========================================================== */
+      window.addEventListener('load', () => {
+        resizeCanvas();
+        initStars();
+        requestAnimationFrame(animateCanvas);
+        renderGallery();
+        renderReasons(reasons);
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+      });
+    })();
+  </script>
+</body>
+</html>
